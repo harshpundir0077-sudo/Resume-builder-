@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Easy Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <h1>✨ Resume Builder</h1>
+
+  <div class="container">
+
+    <!-- Form panel -->
+    <div class="form-box">
+      <h2>📝 Your Details</h2>
+
+      <input id="name" placeholder="Full Name *" />
+      <input id="email" placeholder="Email *" />
+      <input id="phone" placeholder="Phone *" />
+      <input id="address" placeholder="Address" />
+
+      <textarea id="summary" placeholder="Career Goal"></textarea>
+
+      <input id="degree" placeholder="Degree" />
+      <input id="college" placeholder="College" />
+      <input id="year" placeholder="Year" />
+
+      <textarea id="projects" placeholder="Projects"></textarea>
+
+      <input id="skills" placeholder="Skills (html,css,js)" />
+
+      <input type="file" id="photo">
+
+      <select id="template">
+        <option value="template1">🔴 Red</option>
+        <option value="template2">🟣 Purple</option>
+        <option value="template3">🟢 Green</option>
+        <option value="template4">🌸 Pink</option>
+      </select>
+
+      <button onclick="makeResume()">🎨 Make Resume</button>
+      <button onclick="window.print()">🖨️ Print Resume</button>
+    </div>
+
+    <!-- Resume preview -->
+    <div class="resume-box" id="resume">
+      <h2>Fill form → Make Resume</h2>
+    </div>
+
+  </div>
+
+</body>
+</html>
